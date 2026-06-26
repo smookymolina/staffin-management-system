@@ -1,6 +1,6 @@
-# Staffin Management System (SMS)
+# Staffing Management System (SMS)
 
-Este repositorio contiene la estructura y documentación para el desarrollo del **Staffin Management System (SMS)**, una propuesta ejecutiva para **Code Aerospace**.
+Este repositorio contiene la estructura y documentación para el desarrollo del **Staffing Management System (SMS)**, una propuesta ejecutiva para **Code Aerospace**.
 
 ## Estructura del Proyecto
 
